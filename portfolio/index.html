@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Basic SEO -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Pranathi | Web Developer Portfolio showcasing projects, skills, and contact information.">
+    <meta name="keywords" content="Web Developer, Portfolio, HTML, CSS, Frontend Developer">
+    <meta name="author" content="Pranathi">
+
+    <!-- Title -->
+    <title>Pranathi | Web Developer Portfolio</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+        <nav class="navbar">
+            <h1 class="logo">Pranathi</h1>
+
+            <!-- Hamburger Icon -->
+            <div class="hamburger" onclick="toggleMenu()">
+                ☰
+            </div>
+
+            <!-- Navigation Links -->
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#about" onclick="toggleMenu()">About</a></li>
+                <li><a href="#skills" onclick="toggleMenu()">Skills</a></li>
+                <li><a href="#projects" onclick="toggleMenu()">Projects</a></li>
+                <li><a href="#contact" onclick="toggleMenu()">Contact</a></li>
+            </ul>
+        </nav>
+
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+        <div class="hero-content">
+            <h2>Hi, I'm <span>Pranathi</span></h2>
+            <p>A passionate Web Developer creating clean & responsive websites.</p>
+            <a href="#contact" class="btn">Know Me</a>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section">
+    <h2>About Me</h2>
+
+    <p class="about-text">
+        I am a Computer Science Engineering student and an aspiring Web Developer, 
+        currently upskilling with <strong>NxtWave</strong>. I enjoy building 
+        responsive, SEO-friendly websites and exploring AI-integrated workflows 
+        through hands-on projects.
+    </p>
+
+    <p class="about-text">
+        My technical exposure includes frontend development using 
+        <strong>HTML, CSS, and Bootstrap</strong>, along with beginner-level 
+        experience in <strong>Python</strong> and <strong>JavaScript</strong>. 
+        I also have foundational knowledge of <strong>Power BI</strong> and 
+        experience working with <strong>MCP-based AI workflows</strong> using 
+        Pipedream and Cursor IDE.
+    </p>
+    <ul class="about-list">
+        <li>Frontend Development (HTML, CSS, Bootstrap)</li>
+        <li>Beginner Python & JavaScript</li>
+        <li>AI workflow exposure (MCP, Pipedream)</li>
+    </ul>
+
+
+</section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section">
+    <h2>Skills</h2>
+
+    <div class="skills-grid">
+
+        <div class="skill intermediate">HTML</div>
+        <div class="skill intermediate">CSS</div>
+
+        <div class="skill intermediate">Bootstrap</div>
+        <div class="skill intermediate">Python</div>
+        <div class="skill intermediate">SQL</div>
+
+        <div class="skill beginner">MCP Workflows</div>
+        <div class="skill beginner">Prompt Engineering</div>
+
+        <div class="skill beginner">JavaScript (Basics)</div>
+        <div class="skill beginner">Power BI</div>
+
+    </div>
+
+    <!-- Legend -->
+    <div class="skill-legend">
+        <span class="legend beginner">Beginner</span>
+        <span class="legend intermediate">Intermediate</span>
+        <span class="legend strong">Strong</span>
+    </div>
+</section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section">
+        <h2>Projects</h2>
+        <div class="projects-container">
+
+            <div class="project-card">
+                <h3>Portfolio Website</h3>
+                <p>Responsive portfolio using HTML & CSS.</p>
+            </div>
+
+            <div class="project-card">
+                <h3>Landing Page</h3>
+                <p>SEO-friendly product landing page.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section contact">
+    <h2>Contact Me</h2>
+    <p>
+        Email:
+        <a href="https://mail.google.com/mail/?view=cm&fs=1&to=hvpranathi39@gmail.com"
+        target="_blank">
+        Contact via Gmail
+        </a>
+    </p>
+</section>
+
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <p>© 2025 Pranathi. All rights reserved.</p>
+    </footer>
+
+    <script>
+        function toggleMenu() {
+            document.getElementById("navLinks").classList.toggle("show");
+        }
+    </script>
+
+</body>
+</html>
